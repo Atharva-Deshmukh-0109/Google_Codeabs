@@ -1,0 +1,55 @@
+{
+  "generalElection2024": {
+    "candidates": [
+      {
+        "id": "1",
+        "name": "Narendra Modi",
+        "party": "BJP",
+        "constituency": "Varanasi",
+        "state": "Uttar Pradesh",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png",
+        "assets": "₹3.02 Cr",
+        "criminalCases": 0,
+        "status": "DECLARED"
+      },
+      {
+        "id": "2",
+        "name": "Rahul Gandhi",
+        "party": "INC",
+        "constituency": "Rae Bareli",
+        "state": "Uttar Pradesh",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Rahul_Gandhi_Official_Portrait.jpg",
+        "assets": "₹20.4 Cr",
+        "criminalCases": 2,
+        "status": "DECLARED"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "title": "Phase 1 Voting",
+        "date": "2024-04-19",
+        "status": "DECLARED",
+        "description": "Voting completed across 102 constituencies."
+      },
+      {
+        "id": "t2",
+        "title": "Counting Day",
+        "date": "2024-06-04",
+        "status": "DECLARED",
+        "description": "Results declared for all 543 Lok Sabha seats."
+      }
+    ],
+    "stats": [
+      {
+        "id": "s1",
+        "name": "Varanasi",
+        "totalVoters": 1900000,
+        "turnoutPercentage": 56.35,
+        "leadingCandidate": "Narendra Modi",
+        "margin": 152513,
+        "status": "DECLARED"
+      }
+    ]
+  }
+}
